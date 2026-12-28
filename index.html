@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#b3bad9">
-  <meta name="description" content="今晚喝什么？轻点雪克壶，从十款鸡尾酒里随机揭晓一杯。">
+  <meta name="description" content="今晚喝什么？按价位和酒感筛选，或直接从十款鸡尾酒里随机抽一杯。">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
   <title>SIP ✦ 今晚喝什么？</title>
@@ -585,7 +585,204 @@ button:focus-visible{outline:2px solid currentColor}
 @media (prefers-contrast:more) {
   .sip[data-tone="8"]{--ink:white}
 }
-  </style>
+  /* Preferences belong to the opening view. The drink has a bare back chevron. */
+@font-face{font-family:Selection;src:url(data:font/woff2;base64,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) format('woff2');font-weight:570;font-display:swap}
+.preference{
+  margin-inline-start:auto;margin-inline-end:4px;min-height:44px;min-width:44px;
+  color:inherit;outline-offset:0;position:relative;isolation:isolate;border-radius:28px;
+}
+.choice-face{
+  display:flex;gap:.53em;align-items:center;justify-content:center;
+  min-height:34px;padding:0 13px;position:relative;border-radius:999px;
+  font:520 clamp(13px,1.27cqw,15px)/1.25 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  letter-spacing:.02em;white-space:nowrap;
+  background:linear-gradient(150deg,#ffffff36,#ffffff0a 58%,#ffffff1f);
+  box-shadow:inset .5px 1px 1.4px #ffffffac,inset 0 -1px 1.2px #ffffff51,0 2px 7px -3px #16102e2c;
+  transition:transform .25s cubic-bezier(.24,.9,.28,1.32),background-color .22s,color .22s;
+}
+.choice-face svg{width:1.2em;height:1.2em;flex:none}
+.sip[data-tall=true] .choice-face{font-size:clamp(12.5px,3.43cqw,15px)}
+.preference[data-active] .choice-face{color:var(--choice-foreground,#fdfcff);background-color:var(--ink);box-shadow:0 3px 9px -5px #100a2499,inset 0 1px .6px #fff5;}
+.sip:is([data-tone="2"],[data-tone="3"],[data-tone="8"]){--choice-foreground:#291818}
+.sip[data-tone="8"]{--choice-foreground:#073331}
+.preference:active .choice-face,.preference[aria-expanded=true] .choice-face{transform:scale(.946)}
+.preference:disabled{cursor:default}
+.preference:focus-visible{outline:0}
+.preference:focus-visible .choice-face{outline:2px solid var(--ink);outline-offset:2px}
+@media(hover:hover){.preference:enabled:not([data-active]):hover .choice-face{background-color:#fff2}}
+@container (max-width:340px){
+ .choice-face,.sip[data-tall=true] .choice-face{font-size:12px;min-height:31px;padding:0 10px;gap:5px}
+ .preference{margin-right:0}
+}
+@container (max-width:346px) and (max-aspect-ratio:9/10){
+ .sip[data-tall=true] .choice-face{min-height:25px;top:-4px;font-size:12px;padding:0 9px}
+}
+@container (max-width:239px) and (max-aspect-ratio:9/10){
+ .sip[data-tall=true] .choice-face{top:-6px;min-height:24px}
+}
+@container (max-width:308px){
+ .preference[data-active] .choice-summary{display:none}
+ .preference[data-active] .choice-face::after{content:'已筛选'}
+}
+.sip:not([data-step=sealed]) .preference,.sip[data-cover] .back-home{display:none}
+.sip:not([data-step=sealed]) .brand{margin-inline-end:auto}
+.sip[data-one]:not([data-cover]) .dock{visibility:hidden;pointer-events:none}
+.back-home{
+ width:44px;height:44px;margin-inline-start:-17px;margin-inline-end:1px;
+ position:relative;flex:0 0 44px;z-index:1;outline-offset:-4px;border-radius:10px;
+}
+.back-home svg{width:22px;height:22px;transition:transform .2s cubic-bezier(.19,.78,.27,1.22),opacity .2s}
+.back-home:active svg{transform:translateX(-2.5px) scale(.92);opacity:.58}
+.back-home[data-dark="true"]{color:#fff7e7}
+.back-home[data-dark="false"]{color:#17182e}
+@container (max-width:346px){
+ .back-home{margin-inline-end:-1px}
+ .back-home svg{width:19px;height:19px}
+}
+@media (prefers-reduced-motion:reduce){
+ .back-home svg,.choice-face,.apply-choices,.choice-row button{transition:none}
+}
+/* The dialog uses the current drink's light and ink, with a fallback for older WebViews. */
+#sip-choices{
+  --pigment:#1e264b;--wash:#dee3f4;--ink-on:#f9faff;
+  --space-top:max(10px,env(safe-area-inset-top,0px));
+  --space-bottom:max(12px,env(safe-area-inset-bottom,0px));
+  position:fixed;isolation:isolate;inset:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;
+  border:none;padding:var(--space-top) max(12px,env(safe-area-inset-right,0px)) var(--space-bottom) max(12px,env(safe-area-inset-left,0px));
+  background:rgba(12,14,34,.16);overflow:hidden;color:var(--pigment);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;
+}
+#sip-choices:not([open]){display:none}
+#sip-choices[open]{display:flex;justify-content:center;align-items:flex-end}
+#sip-choices::backdrop{background:transparent}
+#sip-choices[data-fallback]{z-index:10}
+#sip-tasting-notes[data-selecting]{filter:blur(7px)}
+.picker-panel{
+  position:relative;box-sizing:border-box;max-height:100%;width:min(100%,422px);
+  --gap:clamp(18px,5.8vw,27px);
+  background:var(--wash);
+  padding:20px var(--gap) var(--gap);border-radius:32px;
+  box-shadow:inset .7px 1px 1.6px #fff,inset -.5px -.8px 1.5px #ffffff89,0 16px 58px -14px #080d2d48;
+  overflow:auto;overscroll-behavior:contain;scrollbar-width:none;
+  transform-origin:bottom center;touch-action:pan-y;
+}
+.picker-panel::-webkit-scrollbar{display:none}
+@supports (background:color-mix(in srgb,red,blue)){
+ .picker-panel{background:linear-gradient(129deg,color-mix(in srgb,var(--wash) 83%,white) 0%,color-mix(in srgb,var(--wash) 96%,white) 82%)}
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ @supports (background:color-mix(in srgb,red,transparent)){
+  .picker-panel{
+    background:linear-gradient(146deg,#ffffff5f,transparent 57%,#ffffff13),color-mix(in srgb,var(--wash) 88%,transparent);
+  }
+ }
+}
+.picker-head{display:flex;align-items:center;gap:7px;min-height:52px;position:relative;touch-action:none}
+.picker-head h2{display:flex;align-items:baseline;gap:.47em;flex:1 0 auto;font:570 19px/1.1 Selection,"Songti SC",serif;letter-spacing:.025em;margin:0;outline:0}
+.hit-number{font:italic 400 46px/1 Tonic,Georgia,serif;letter-spacing:-.057em;display:inline-block;padding-right:.04em}
+.clear-choices{display:flex;justify-content:center;gap:4px;height:44px;min-width:54px;font-size:13px;font-weight:500;letter-spacing:.045em;border-radius:14px}
+.clear-choices:disabled{opacity:.48}
+.dismiss-choices{border-radius:50%;width:44px;height:44px;position:relative;isolation:isolate;margin-right:-7px}
+.dismiss-choices::after{content:"";position:absolute;inset:6px;background:#ffffff6b;border-radius:inherit;z-index:-1;box-shadow:inset 0 1px 1px #fffe,inset 0 -1px 1px #ffffff71}
+.picker-panel button:focus-visible{outline-offset:2px}
+.options-stack{display:grid;gap:23px;margin:23px 0 27px}
+.choice-caption{display:flex;align-items:baseline;justify-content:space-between;margin:0 2px 10px;line-height:1.25}
+.choice-caption h3{font-size:15px;letter-spacing:.09em;font-weight:600;margin:0}
+.choice-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.choice-row button{
+  display:flex;align-items:center;justify-content:center;flex-direction:column;
+  gap:5px;border-radius:17px;height:48px;position:relative;isolation:isolate;
+  font-weight:530;font-size:15px;line-height:1.14;letter-spacing:.02em;
+  box-shadow:inset 0 1px 1.2px #fffffff0,inset 0 -.9px 1.3px #fff8,0 2px 4px -2px #070f3121;
+  background:linear-gradient(145deg,#ffffff69,#ffffff3b 81%,#ffffff4f);
+  transition:background-color .2s,color .2s,transform .21s cubic-bezier(.2,.89,.29,1.34),box-shadow .21s;
+}
+.choice-row button:not([data-number="0"])[data-money]{font-size:17px;font-weight:555;font-variant-numeric:tabular-nums;letter-spacing:-.015em}
+.choice-row button small{font-size:.76em;margin-right:.13em}
+.choice-row button[aria-pressed=true],.apply-choices{
+  color:var(--ink-on);background-color:var(--pigment);
+  background-image:linear-gradient(158deg,#ffffff19,#ffffff00 73%,#ffffff0a);
+  box-shadow:inset .5px 1.1px 1.3px #ffffff53,inset 0 -1px 1.2px #0e101520,0 5px 13px -6px #0b102f60;
+}
+.choice-row button[aria-pressed=true]::after{
+  content:"";position:absolute;top:6px;right:7px;width:5px;height:2.6px;
+  border-left:1.35px solid currentColor;border-bottom:1.35px solid currentColor;transform:rotate(-45deg)
+}
+.choice-row[data-dimension="strength"] button{height:56px}
+.choice-row .gauge{font-size:10px;gap:3px}
+.choice-row .gauge i{height:4.5px;width:4.5px}
+.choice-row .gauge i:not(.on){opacity:.48}
+.apply-choices{width:100%;min-height:52px;padding-inline:10px;border-radius:34px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:16px;letter-spacing:.053em;font-weight:560;transition:transform .22s ease,opacity .22s}
+.apply-choices:disabled{opacity:.55}
+.match-hint{font-size:13px;line-height:1.38;text-align:center;margin:-8px 0 13px;opacity:.82;letter-spacing:.02em}
+@media (hover:hover){.choice-row button[aria-pressed=false]:hover,.dismiss-choices:hover::after{background-color:#ffffff6e}}
+.picker-panel button:enabled:active{transform:scale(.954)}
+.picker-panel .apply-choices:enabled:active{transform:scale(.98)}
+@media (min-width:680px) and (min-height:520px){
+ #sip-choices[open]{align-items:center}
+ .picker-panel{border-radius:34px;padding:25px 30px 30px;transform-origin:center}
+}
+@media (max-width:350px){
+ #sip-choices{padding-left:8px;padding-right:8px}
+ .picker-panel{--gap:16px;border-radius:25px;padding-top:14px}
+ .choice-row{gap:6px}
+ .choice-row button{border-radius:14px;font-size:14px}
+ .choice-row button:not([data-number="0"])[data-money]{font-size:16px}
+ .picker-head h2{font-size:17px}
+ .hit-number{font-size:41px}
+ .choice-row button[aria-pressed=true]::after{top:6px;right:5px}
+}
+@media (max-height:450px){
+ .picker-panel{padding-top:12px;padding-bottom:16px;--gap:18px;border-radius:25px}
+ .picker-head,.dismiss-choices,.clear-choices{min-height:44px}
+ .hit-number{font-size:36px}
+ .choice-row button{height:44px}
+ .choice-row[data-dimension="strength"] button{height:48px}
+ .options-stack{gap:11px;margin:8px 0 16px}
+ .match-hint{margin:0 0 9px;font-size:12px}
+ .choice-caption{margin-bottom:7px}
+ .apply-choices{min-height:45px}
+}
+@media (max-height:350px) and (max-width:539px){
+ .picker-panel{padding:6px 15px 11px;border-radius:22px}
+ .options-stack{gap:7px;margin:4px 0 8px}
+ .choice-caption{margin-bottom:5px}
+ .choice-caption h3{font-size:14px}
+ .match-hint{margin-bottom:6px}
+}
+@media (max-height:312px) and (max-width:539px){
+ .choice-group{display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:5px}
+ .choice-caption{margin:0}
+ .choice-row{gap:5px}
+ .choice-row button{font-size:13px;border-radius:13px}
+ .choice-row button:not([data-number="0"])[data-money]{font-size:15px}
+ .choice-row button[aria-pressed=true]::after{top:5px;right:5px}
+ .options-stack{gap:9px;margin:8px 0 11px}
+ .picker-panel{padding:9px 14px 12px}
+}
+@media (min-width:540px) and (max-height:450px){
+ #sip-choices[open]{align-items:center}
+ .picker-panel{width:min(100%,708px);padding:12px 22px 19px}
+ .options-stack{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px}
+ .choice-row button{height:48px;font-size:14px}
+ .choice-row{gap:6px}
+ .picker-foot{display:flex;align-items:center;gap:20px;justify-content:flex-end}
+ .match-hint{margin:0 auto 0 0}
+ .apply-choices{width:48%;min-width:196px}
+}
+@media (min-width:540px) and (max-width:650px) and (max-height:450px){
+ .picker-panel{padding:10px 15px 17px}
+ .options-stack{column-gap:15px}
+ .choice-row{gap:5px}
+ .choice-row button:not([data-number="0"])[data-money]{font-size:15px}
+ .choice-row button[aria-pressed=true]::after{top:5px;right:5px}
+}
+@media (prefers-reduced-transparency:reduce){#sip-choices .picker-panel{background:var(--wash)}#sip-tasting-notes[data-selecting]{filter:none}}
+@media (forced-colors:active){.choice-row button[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-2px}.preference,.apply-choices{border:1px solid ButtonText}}
+
+
+</style>
 </head>
 <body>
 <main>
@@ -594,10 +791,21 @@ button:focus-visible{outline:2px solid currentColor}
     <section class="sip" data-step="sealed" data-cover aria-busy="true" aria-label="SIP 随机选酒">
       <canvas class="hero" width="832" height="520" role="img" aria-label="银色雪克壶"></canvas>
       <div class="mast">
+        <button class="back-home" type="button" aria-label="返回雪克壶">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round"><path d="M15.8 4.1 7.9 12l7.9 7.9"/></svg>
+        </button>
         <svg class="brand" viewBox="0 0 116 42" role="img" aria-label="SIP">
           <path fill="currentColor" fill-rule="evenodd" d="M.7 28.3h12.1c.34 3.1 2.62 4.72 6.51 4.72 3.64 0 5.24-.93 5.24-2.99 0-2.05-1.8-2.88-8.56-4.14C5.74 24.05 1.78 20.22 1.78 13.31 1.78 5.39 8.34 1 18.91 1c10.57 0 16.56 4.62 17.16 12.52H24.31C24 11 22.13 9.47 18.91 9.47c-3.05 0-4.83 1.08-4.83 2.86 0 1.89 1.18 2.61 7.89 3.89 10.57 1.99 15.07 5.27 15.07 12.62 0 7.66-6.64 12.45-17.99 12.45C7.53 41.29 1.05 36.25.7 28.3ZM40 1.87H52v38.48H40zM56.1 1.87H74c10.31 0 16.41 5.1 16.41 14.02 0 8.66-6.17 14.04-16.41 14.04h-6v10.42H56.1ZM68 11.17v9.51h4.76c3.66 0 5.69-1.67 5.69-4.81 0-3.06-2.03-4.70-5.69-4.70Z"/>
           <path fill="currentColor" d="M101 5.5C102.9 15.62 105.69 19.06 116 21c-10.31 1.9-13.1 5.38-15 15.5C99.13 26.38 96.33 22.9 86 21c10.33-1.94 13.13-5.38 15-15.5Z"/>
         </svg>
+        <button type="button" class="preference" aria-label="筛选价位和酒感" aria-haspopup="dialog" aria-controls="sip-choices" aria-expanded="false" disabled>
+          <span class="choice-face">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/>
+            </svg>
+            <span class="choice-summary">价位 · 酒感</span>
+          </span>
+        </button>
         <button type="button" class="glass sound" aria-label="关闭音效" aria-pressed="true">
           <canvas class="lens" aria-hidden="true"></canvas><span class="glow" aria-hidden="true"></span>
           <svg class="speaker" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -623,7 +831,7 @@ button:focus-visible{outline:2px solid currentColor}
         </div>
       </div>
       <div class="endline">
-        <span class="price"><small>¥</small>68</span>
+        <span class="price"><small>¥</small><span class="amount"></span></span>
         <span class="strength" role="img" aria-label="酒感">
           <span class="gauge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
           <span class="degree"></span>
@@ -650,6 +858,34 @@ button:focus-visible{outline:2px solid currentColor}
   <p class="problem" role="alert" hidden>这杯酒没能加载。<a href="">重新打开</a></p>
   <noscript>请开启 JavaScript 后重新打开。</noscript>
 </main>
+<dialog id="sip-choices" aria-label="筛选价位和酒感" aria-describedby="sip-match-status" aria-modal="true">
+  <section class="picker-panel">
+    <header class="picker-head">
+      <h2 tabindex="-1" autofocus><span class="hit-number">10</span><span>杯可选</span></h2>
+      <button class="clear-choices" type="button" aria-label="重置全部筛选"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M4.3 6.7A6.9 6.9 0 1 1 3.3 12M4 2v5h5"/></svg>重置</button>
+      <button class="dismiss-choices" type="button" aria-label="关闭筛选"><svg viewBox="0 0 18 18" height="16" width="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="m4 4 10 10M14 4 4 14"/></svg></button>
+    </header>
+    <div class="options-stack">
+      <div class="choice-group" role="group" aria-labelledby="sip-prices-head">
+        <div class="choice-caption"><h3 id="sip-prices-head">价位</h3></div>
+        <div class="choice-row" data-dimension="price"></div>
+      </div>
+      <div class="choice-group" role="group" aria-labelledby="sip-strength-head">
+        <div class="choice-caption"><h3 id="sip-strength-head">酒感</h3></div>
+        <div class="choice-row" data-dimension="strength"></div>
+      </div>
+    </div>
+    <footer class="picker-foot">
+      <span id="sip-match-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></span>
+      <p class="match-hint"></p>
+      <button type="button" class="apply-choices">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2C11.5 9.4 12.6 11 20 12.5 12.6 14 11.5 15.5 10 23 8.5 15.5 7.4 14 0 12.5 7.4 11 8.5 9.4 10 2ZM19 0c.65 3.6 1.4 4.36 5 5-3.6.66-4.35 1.45-5 5-.7-3.55-1.39-4.34-5-5 3.61-.64 4.3-1.4 5-5Z"/></svg>
+        <span>随机一杯</span>
+      </button>
+    </footer>
+  </section>
+</dialog>
+
 <script>
   (function(){
     const root=document.getElementById('sip-tasting-notes'),get=s=>root.querySelector(s);
@@ -2433,7 +2669,7 @@ function barSounds(button){
   window.addEventListener('pagehide',hush);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)hush()});
   setButton();
-  return {arm,touch:arm,send,unpack,prepare}
+  return {arm,touch:arm,send,unpack,prepare,hush}
 }
 // The colour field behind the controls is the same image that feeds the
 // animated liquid and page edges. Never read pixels from the GPU canvas.
@@ -2545,6 +2781,203 @@ const notes=[
   ["Piña Colada","菠萝的那点酸，融进了椰香里。","绵密 香甜 椰香","白朗姆酒、椰浆、菠萝汁",2]
 ];
 const feel=power=>'酒感'+['','偏轻','适中','偏强'][power];
+const menuPrices={"莫吉托":68,"蓝色泻湖":58,"尼格罗尼":68,"咖啡马天尼":88,"大都会":68,"玛格丽特":58,"阿佩罗气泡酒":88,"飞行":88,"莫斯科骡子":58,"椰林飘香":88};
+// Empty selections mean no restriction. Alternatives within a group are a union.
+// Menu prices, spoken feedback and the draw all use the same ten records.
+function setupChoices(){
+  const dialog=document.getElementById('sip-choices'),trigger=get('.preference'),back=get('.back-home');
+  const item=sel=>dialog.querySelector(sel),panel=item('.picker-panel'),heading=item('.picker-head');
+  const status=item('#sip-match-status'),count=item('.hit-number'),apply=item('.apply-choices');
+  const dismiss=item('.dismiss-choices'),clear=item('.clear-choices'),hint=item('.match-hint');
+  const summary=trigger.querySelector('.choice-summary');
+  const currency=n=>'¥'+n,level=n=>['','偏轻','适中','偏强'][n];
+  const cards=names.map((name,i)=>({i,price:menuPrices[name],strength:notes[i][4]}));
+  const values={price:[...new Set(cards.map(card=>card.price))].sort((a,b)=>a-b),strength:[1,2,3]};
+  const options=[];
+  const empty=()=>({price:[],strength:[]});
+  const match=f=>cards.filter(c=>(!f.price.length||f.price.includes(c.price))&&
+                               (!f.strength.length||f.strength.includes(c.strength))).map(c=>c.i);
+  let committed=empty(),pool=match(committed),draft=empty(),matches=[],source,press=null;
+  let intro=null,pop=null;
+  const accessible=f=>[f.price.length?'价位'+f.price.map(currency).join('或'):'价位不限',
+    f.strength.length?'酒感'+f.strength.map(level).join('或'):'酒感不限'].join('，');
+  function publish(){
+    const labels=[];
+    if(committed.price.length)labels.push(committed.price.map(currency).join('/'));
+    if(committed.strength.length){
+      const included=committed.strength.map(level).join('/');
+      labels.push('酒感'+included);
+    }
+    summary.textContent=labels.join(' · ')||'价位 · 酒感';
+    trigger.setAttribute('aria-label','筛选价位和酒感，'+accessible(committed)+'，'+pool.length+'杯符合');
+    trigger.toggleAttribute('data-active',!!labels.length);
+    scene.toggleAttribute('data-one',pool.length===1);
+  }
+  function paintOptions(animate=true){
+    matches=match(draft);
+    for(const {node,key,num} of options){
+      const on=num?draft[key].includes(num):draft[key].length===0;
+      node.setAttribute('aria-pressed',String(on))
+    }
+    const n=matches.length,prev=count.textContent;
+    count.textContent=String(n);
+    if(animate&&prev!==count.textContent&&!reduced&&count.animate){
+      pop?.cancel();pop=count.animate([{opacity:.38,transform:'translateY(4px) scale(.94)'},{opacity:1,transform:'none'}],
+        {duration:214,easing:'cubic-bezier(.2,.7,.21,1)'})
+    }
+    const action=!n?'暂无可选酒款':n===1?'揭晓这杯':'随机一杯';
+    status.textContent=n+'杯符合。'+(!n?'请放宽筛选条件。':'');
+    apply.querySelector('span').textContent=action;
+    apply.disabled=!n;
+    hint.textContent=n===1?'只有一杯符合，可多选价位或酒感':!n?'试试其他价位或酒感':
+      !draft.price.length&&!draft.strength.length?'价位和酒感都可以多选':'可多选，换杯时保留筛选条件';
+    clear.disabled=!draft.price.length&&!draft.strength.length
+  }
+  function toggle(key,num){
+    const next=new Set(draft[key]);
+    if(!num)next.clear();
+    else if(next.has(num))next.delete(num);
+    else next.add(num);
+    draft[key]=next.size===values[key].length?[]:values[key].filter(n=>next.has(n));
+    paintOptions()
+  }
+  for(const key of Object.keys(values)){
+    const row=item('[data-dimension="'+key+'"]');
+    for(const num of [0,...values[key]]){
+      const node=document.createElement('button');
+      node.type='button';node.dataset.number=String(num);
+      let label='不限';
+      if(!num)node.textContent=label;
+      else if(key==='price'){
+        node.dataset.money='';label=num+'元';
+        const value=document.createElement('span'),symbol=document.createElement('small');
+        symbol.textContent='¥';value.append(symbol,String(num));node.append(value)
+      }else{
+        label=level(num);
+        const dots=document.createElement('span');
+        dots.setAttribute('aria-hidden','true');dots.className='gauge';
+        for(let k=0;k<5;k++){
+          const dot=document.createElement('i');if(k<=num)dot.className='on';dots.append(dot)
+        }
+        node.append(dots,label)
+      }
+      node.setAttribute('aria-label',(key==='price'?'价位':'酒感')+label);
+      node.addEventListener('click',()=>toggle(key,num));
+      row.append(node);options.push({node,key,num})
+    }
+  }
+  function open(){
+    if(!paint||prompting||step!=='sealed'||opened())return;
+    source=trigger;
+    draft={price:committed.price.slice(),strength:committed.strength.slice()};
+    paintOptions(false);trigger.setAttribute('aria-expanded','true');
+    root.setAttribute('data-selecting','');
+    if(frame){cancelAnimationFrame(frame);frame=0}
+    if(guard){clearTimeout(guard);guard=0}
+    last=null;stamp=null;held=false;toX=toY=0;
+    if(typeof dialog.showModal==='function')dialog.showModal();
+    else{
+      dialog.dataset.fallback='';dialog.setAttribute('open','');root.setAttribute('inert','');
+      item('h2').focus({preventScroll:true})
+    }
+    panel.scrollTop=0;
+    if(!reduced&&panel.animate){
+      const lift=innerWidth<680?'translateY(29px) scale(.987)':'translateY(9px) scale(.98)';
+      intro=panel.animate([{opacity:.1,transform:lift},{opacity:1,transform:'none'}],{duration:274,easing:'cubic-bezier(.19,.9,.25,1)'})
+    }
+  }
+  const opened=()=>dialog.hasAttribute('open');
+  function finish(){
+    press=null;intro?.cancel();pop?.cancel();
+    panel.style.transform='';
+    root.removeAttribute('data-selecting');
+    root.removeAttribute('inert');
+    trigger.setAttribute('aria-expanded','false');
+    if(source?.isConnected&&!source.disabled)source.focus({preventScroll:true});
+    source=null;last=null;stamp=null;
+    if(!reduced)wake()
+  }
+  function close(){
+    if(!opened())return;
+    if(dialog.close)dialog.close();else dialog.removeAttribute('open');
+    finish()
+  }
+  function submit(){
+    if(step!=='sealed'||!opened()||!matches.length)return;
+    committed=draft;pool=matches.slice();publish();
+    close();
+    drawFirst()
+  }
+  trigger.addEventListener('click',()=>open());
+  clear.addEventListener('click',()=>{draft=empty();paintOptions()});
+  dismiss.addEventListener('click',close);
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+  dialog.addEventListener('close',()=>{if(!opened()&&source)finish()});
+  dialog.addEventListener('click',e=>{if(e.target===dialog)close()});
+  dialog.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){e.preventDefault();close();return}
+    if(e.key==='Tab'){
+      const stops=dialog.querySelectorAll('button:enabled'),first=stops[0],end=stops[stops.length-1];
+      if((e.shiftKey&&(document.activeElement===first||document.activeElement===item('h2')))||(!e.shiftKey&&document.activeElement===end)){
+        e.preventDefault();(e.shiftKey?end:first).focus()
+      }
+    }
+  });
+  // On iOS permission and sound must still be unlocked during the user's tap.
+  apply.addEventListener('pointerdown',()=>{if(step==='sealed'&&!prompting)fx.arm()},{passive:true});
+  apply.addEventListener('click',submit);
+  heading.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary||e.target.closest('button')||e.button!==0||panel.scrollTop>0)return;
+    press={id:e.pointerId,y:e.clientY};heading.setPointerCapture(e.pointerId)
+  });
+  heading.addEventListener('pointermove',e=>{
+    if(press?.id!==e.pointerId||reduced)return;
+    const y=Math.max(0,e.clientY-press.y);panel.style.transform='translateY('+y*.76+'px)'
+  });
+  function release(e){
+    if(press?.id!==e.pointerId)return;
+    const back=panel.style.transform,hide=e.type==='pointerup'&&e.clientY-press.y>65;
+    press=null;panel.style.transform='';
+    if(hide)close();
+    else if(!reduced&&back&&panel.animate)panel.animate([{transform:back},{transform:'none'}],{duration:170})
+  }
+  for(const t of ['pointerup','pointercancel','lostpointercapture'])heading.addEventListener(t,release);
+  function stage(v){
+    trigger.disabled=v!=='sealed'||!paint;
+    if(v==='menu'&&pool.length===1)button.disabled=true;
+    if(v==='sealed')invite.textContent=pool.length===1?'揭晓这杯':'随机一杯'
+  }
+  // Restore the actual shaker view without a reload, a second motion prompt or an old queued draw.
+  back.addEventListener('click',e=>{
+    if(!paint||scene.hasAttribute('data-cover')||opened())return;
+    fx.hush();
+    if(frame){cancelAnimationFrame(frame);frame=0}
+    if(guard){clearTimeout(guard);guard=0}
+    for(const el of [invite,button.querySelector('.motif')])el.getAnimations?.().forEach(a=>a.cancel());
+    pending=null;delete button.dataset.pending;delete button.dataset.busy;
+    get('.dock').removeAttribute('data-moving');
+    last=stamp=null;cut=age=elapsed=clock=0;
+    held=false;eyeX=eyeY=toX=toY=0;neutral();
+    tone=-1;printed=null;delete scene.dataset.tone;
+    shot={a:0,b:0,previous:0};bind();
+    canvas.setAttribute('aria-label','银色雪克壶');
+    phase('sealed');edgeRects=lastPlate=null;resetOptics();render();
+    if(pool.length===1)button.setAttribute('aria-label','揭晓这杯');
+    get('.sr-only').textContent='已返回雪克壶。'+accessible(committed)+'，'+pool.length+'杯可选。';
+    if(!reduced){
+      canvas.animate?.([{opacity:.14},{opacity:1}],{duration:305,easing:'cubic-bezier(.19,.75,.22,1)'});
+      wake()
+    }
+    if(e.detail===0)trigger.focus({preventScroll:true})
+  });
+  publish();
+  return {stage,opened,first:()=>pool[Math.floor(Math.random()*pool.length)],
+    next:()=>{
+      const other=pool.filter(i=>i!==shot.b&&i!==pending);
+      return other.length?other[Math.floor(Math.random()*other.length)]:null
+    }}
+}
+
 function printedMenu(){
   const heading=get('.drink'),latin=get('.latin'),story=get('.story'),profile=get('.profile'),strength=get('.strength'),
         degree=get('.degree'),pips=Array.from(strength.querySelectorAll('i')),
@@ -2574,6 +3007,7 @@ function printedMenu(){
         profile.append(tag)
       }
       recipe.textContent=d[3];
+      price.querySelector('.amount').textContent=menuPrices[cn];
       const level=d[4]+1;
       const label=feel(d[4]);
       degree.textContent=label;
@@ -2590,9 +3024,10 @@ function printedMenu(){
     const unveiling=!intro&&scene.hasAttribute('data-cover');
     const origin=unveiling&&animate&&!reduced?dock.getBoundingClientRect():null;
     scene.toggleAttribute('data-cover',intro);
+    const changed=!intro&&price.textContent!==("¥"+menuPrices[cn]);
     prepare(id);
     if(!intro){
-      live.textContent=[cn,d[0],d[1],d[2],d[3],feel(d[4]),'68元'].join('，')
+      live.textContent=[cn,d[0],d[1],d[2],d[3],feel(d[4]),menuPrices[cn]+'元'].join('，')
     }
     if(unveiling)resetOptics();
     if(!animate||reduced)return;
@@ -2605,6 +3040,7 @@ function printedMenu(){
         {transform:'translate(0,0) scaleX(1)'}],539,0,'cubic-bezier(.24,.71,.21,1)');
       tween(price,[{opacity:0,transform:'translateY(.16em)'},{opacity:1,transform:'none'}],440,330)
     }
+    if(changed&&!origin)tween(price,[{opacity:.18,transform:'translateY(.15em)'},{opacity:1,transform:'none'}],300,0);
     // Give the name a single italic entrance. Keep its natural kerning.
     tween(latin,[{opacity:0,transform:'translateY(.30em) skewX(-4deg) scale(.979,.88)'},
       {opacity:1,transform:'translateY(-.016em) skewX(.6deg) scale(1,1.013)',offset:.72},
@@ -2879,6 +3315,7 @@ function control(button){
     function phase(v){
       step=scene.dataset.step=v;
       button.disabled=!paint||v==='shaking'||v==='serving';
+      choices.stage(v);
       button.classList.toggle('mix',v==='sealed');
       button.classList.toggle('roll',v!=='sealed');
       button.setAttribute('aria-label',v==='sealed'?'随机来一杯':v==='menu'?'随机换杯':'调制中');
@@ -2887,6 +3324,7 @@ function control(button){
 
     const coarsePointer=matchMedia('(pointer: coarse)');
     let prompting=false;
+    const choices=setupChoices();
     function spinning(first){
       if(reduced)return;
       const icon=button.querySelector('.motif');
@@ -2902,7 +3340,7 @@ function control(button){
       if(first)invite.textContent='调制中'
     }
     function drawFirst(){
-      if(!paint||step!=='sealed'||prompting)return;
+      if(!paint||step!=='sealed'||prompting||choices.opened())return;
       fx.touch();
       const prompt=unlockSensors();
       if(!prompt)return reveal();
@@ -2916,7 +3354,7 @@ function control(button){
     }
     function reveal(){
       if(!paint||step!=='sealed')return;
-      const i=Math.floor(Math.random()*names.length);
+      const i=choices.first();
       shot={a:i,b:i,previous:0,first:true};bind();
       menu.out();spinning(true);fx.send(i,plan.length,true,reduced);
       last=null;age=cut=elapsed=0;
@@ -2930,10 +3368,10 @@ function control(button){
       menu.out();spinning(false);fx.send(id,plan.length,false,reduced,shot.a)
     }
     function another(){
-      if(!paint||step!=='menu')return;
+      if(!paint||step!=='menu'||choices.opened())return;
+      const id=choices.next();
+      if(id===null)return;
       fx.touch();
-      const pool=names.map((_,i)=>i).filter(i=>i!==shot.b&&i!==pending);
-      const id=pool[Math.floor(Math.random()*pool.length)];
       if(reduced){start(id);age=3.45;title(id);render()}
       else if(age+1e-6<plan.ready){
         pending=id;button.dataset.pending='true';button.dataset.busy='queued'
@@ -2949,7 +3387,7 @@ function control(button){
     function draw(now){
       frame=0;
       if(guard){clearTimeout(guard);guard=0}
-      if(!paint||!visible||!root.isConnected)return;
+      if(!paint||!visible||!root.isConnected||choices.opened())return;
       const active=busy()||held;
       if(!active&&stamp!=null&&now-stamp<12){wake();return}
       const dt=last==null?0:Math.max(0,Math.min(.05,(now-last)/1000));
@@ -2980,7 +3418,7 @@ function control(button){
       if(!reduced||busy())wake()
     }
     function wake(){
-      if(!visible||!paint||!root.isConnected)return;
+      if(!visible||!paint||!root.isConnected||choices.opened())return;
       if(!frame)frame=requestAnimationFrame(draw);
       if(!guard&&busy()&&typeof setTimeout==='function'&&!document.hidden){
         guard=setTimeout(()=>{
@@ -3025,6 +3463,7 @@ function control(button){
       }
       const mark=get('.brand').getBoundingClientRect();
       const items=[
+        [get('.back-home'),sample(mark.left-21,mark.top+.5*mark.height)],
         [get('.brand'),sample(mark.left+mark.width*.43,mark.top+.5*mark.height)],
         [get('.price'),sample(body.x+body.width*(tall?.119:.107),body.y+body.height*(tall?.91:.84))]
       ];
